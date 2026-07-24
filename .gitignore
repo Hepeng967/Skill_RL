@@ -1,0 +1,76 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experiment outputs
+**/results/
+**/result/
+**/logs/
+**/log/
+tb_*/
+runs/
+**/selected_runs*/
+**/batch_logs/
+wandb/
+*.log
+*.pid
+*.latest_log
+*.jsonl
+
+# Dataset payloads. Keep only top-level documentation, metadata, and helpers.
+**/dataset/*
+!**/dataset/*.md
+!**/dataset/*.txt
+!**/dataset/*.json
+!**/dataset/*.yaml
+!**/dataset/*.yml
+!**/dataset/*.py
+!**/dataset/*.sh
+**/datasets/*
+!**/datasets/*.md
+!**/datasets/*.txt
+!**/datasets/*.json
+!**/datasets/*.yaml
+!**/datasets/*.yml
+!**/datasets/*.py
+!**/datasets/*.sh
+**/dataset_enhancement/*
+!**/dataset_enhancement/*.md
+!**/dataset_enhancement/*.txt
+!**/dataset_enhancement/*.json
+!**/dataset_enhancement/*.yaml
+!**/dataset_enhancement/*.yml
+!**/dataset_enhancement/*.py
+!**/dataset_enhancement/*.sh
+
+# Model checkpoints and serialized experiment data
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+
+# Archives and OS/editor files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
+.idea/
+.vscode/

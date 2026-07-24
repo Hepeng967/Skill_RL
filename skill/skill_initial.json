@@ -1,0 +1,34 @@
+{
+    "marine_skills_5": [
+      "INITIAL_FORMING_ADVANCE",
+      "FOCUS_FIRE",
+      "HIT_AND_RUN",
+      "DISPERSE_LINEUP",
+      "GROUPING_REGROUP"
+    ],
+    "marine_skills_7": [
+      "INITIAL_FORMING_ADVANCE",
+      "GROUPING_REGROUP",
+      "FOCUS_FIRE",
+      "TARGET_SWITCH_OVERKILL_AVOIDANCE",
+      "HIT_AND_RUN",
+      "FULL_RETREAT_REPOSITION",
+      "DISPERSE_LINEUP"
+    ],
+    "stalker_zealot_skills_5": [
+      "FORMATION_ADVANCE",
+      "GROUPING_COORDINATION",
+      "FOCUS_FIRE",
+      "FRONTLINE_BACKLINE_ENGAGE",
+      "HIT_AND_RUN_KITING"
+    ],
+    "stalker_zealot_skills_7": [
+      "FORMATION_ADVANCE",
+      "GROUPING_COORDINATION",
+      "FOCUS_FIRE",
+      "FRONTLINE_ABSORB_BACKLINE_FIRE",
+      "CLOSE_RANGE_ENGAGEMENT",
+      "LONG_RANGE_POKE_KITING",
+      "RETREAT_REPOSITION"
+    ]
+}

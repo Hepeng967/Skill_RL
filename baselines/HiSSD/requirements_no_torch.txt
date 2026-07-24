@@ -1,0 +1,16 @@
+h5py
+imageio
+matplotlib
+numpy
+probscale
+pygame
+pytest
+pyyaml==5.4.1
+sacred
+scipy
+seaborn
+snakeviz
+tensorboard
+tensorboard-logger
+tensorboardx
+git+https://github.com/oxwhirl/smac.git
